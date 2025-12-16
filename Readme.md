@@ -53,3 +53,5 @@
 
 ---
 https://en.wikipedia.org/wiki/.dbf
+
+python读取shp 代码参考。 https://github.com/GeospatialPython/pyshp
